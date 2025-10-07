@@ -7,7 +7,9 @@ public class Animal {
     private boolean isMammal;
     static int nbrAnimals = 0;
 
-    public Animal() { nbrAnimals++; }
+    public Animal() {
+        nbrAnimals++;
+    }
 
     public Animal(String family, String name, int age, boolean isMammal) {
         this.family = family;

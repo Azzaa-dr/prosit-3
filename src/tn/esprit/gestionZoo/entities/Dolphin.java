@@ -3,9 +3,7 @@ package tn.esprit.gestionZoo.entities;
 public class Dolphin extends Aquatic {
     private float swimmingSpeed;
 
-    public Dolphin() {
-        super();
-    }
+    public Dolphin() { super(); }
 
     public Dolphin(String family, String name, int age, boolean isMammal, String habitat, float swimmingSpeed) {
         super(family, name, age, isMammal, habitat);
@@ -17,7 +15,7 @@ public class Dolphin extends Aquatic {
 
     @Override
     public void swim() {
-        System.out.println("This dolphin is swimming.");
+        System.out.println(getName() + " the dolphin is swimming at " + swimmingSpeed + " km/h.");
     }
 
     @Override
@@ -25,4 +23,3 @@ public class Dolphin extends Aquatic {
         return super.toString() + ", swimmingSpeed=" + swimmingSpeed;
     }
 }
-

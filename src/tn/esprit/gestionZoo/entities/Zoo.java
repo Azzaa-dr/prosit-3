@@ -37,19 +37,21 @@ public class Zoo {
     public int getNbrAnimals() { return nbrAnimals; }
 
 
-    public boolean addAnimal(Animal animal) {
+    public void addAnimal(Animal animal) throws ZooFullException {
         if (nbrAnimals >= nbrCage1) {
-            System.out.println("The zoo is full, cannot add more animals!");
-            return false;
+            throw new ZooFullException("The zoo is full! Cannot add more animals.");
         }
+
         if (animal == null) {
             System.out.println("Cannot add null animal!");
-            return false;
+            return;
         }
+
         animals[nbrAnimals++] = animal;
         System.out.println(animal.getName() + " added to the zoo.");
-        return true;
+        System.out.println("Total animals: " + nbrAnimals);
     }
+
 
 
     public void addAquaticAnimal(Aquatic aquatic) {
